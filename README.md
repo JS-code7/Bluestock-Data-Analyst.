@@ -1,3 +1,6 @@
+# Bluestock-Data-Analyst.
+Data Sets And Reports Of the Carried Work.
+
 # Bluestock Fintech — Data Analyst Journey
 
 > A structured learning diary and portfolio documenting my Data Analyst internship journey: concepts studied, work completed, analysis notebooks, project evidence, reflections, and the skills I am building for a career in data analytics and fintech.
