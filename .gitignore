@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data and outputs (include only when redistribution is permitted)
+data/raw/*
+data/private/*
+*.parquet
+*.sqlite
+*.db
+
+# Local editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Notebook outputs can be large or sensitive; review before committing
